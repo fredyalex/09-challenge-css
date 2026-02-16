@@ -1,0 +1,57 @@
+/* Colour Tokens */
+:root {
+    /* background */
+    --background-brand-primary: var(--cyan-50);
+    --background-brand-secundary: var(--cyan-20);
+    --background-brand-tertiary: var(--cyan-10);
+    --background-neutral-disabled: var(--blue-50);
+    --background-neutral-primary: var(--blue-10);
+    --background-neutral-secundary: var(--blue-20);
+    --background-neutral-tertiary: var(--blue-30);
+    --background-neutral-inverse-primary: var(--blue-100);
+    --background-neutral-inverse-secundary: var(--blue-90);
+    --background-neutral-inverse-tertiary: var(--blue-60);
+    --background-semantic-error-bold: var(--red-60);
+    --background-semantic-error-subtle: var(--red-20);
+    --background-semantic-info-bold: var(--blue-80);
+    --background-semantic-info-subtle: var(--blue-20);
+    --background-semantic-success-bold: var(--green-70);
+    --background-semantic-success-subtle: var(--green-30);
+    --background-semantic-warning-bold: var(--yellow-60);
+    --background-semantic-warning-subtle: var(--yellow-20);
+
+    /* border */
+    --border-brand-inversa: var(--cyan-20);
+    --border-brand-primary: var(--cyan-50);
+    --border-neutral-primary: var(--blue-60);
+    --border-neutral-secondary: var(--blue-50);
+    --border-neutral-inverso-primary: var(--blue-50);
+    --border-neutral-inverso-secondary: var(--blue-60);
+    --border-semantic-error-inversa: var(--red-20);
+    --border-semantic-error-primary: var(--red-50);
+    --border-semantic-info-inversa: var(--blue-20);
+    --border-semantic-info-primary: var(--blue-50);
+    --border-semantic-success-inversa: var(--green-30);
+    --border-semantic-success-primary: var(--green-50);
+    --border-semantic-warning-inversa: var(--yellow-30);
+    --border-semantic-warning-primary: var(--yellow-50);
+
+    /* text */
+    --text-brand-inverse: var(--cyan-10);
+    --text-brand-primary: var(--cyan-50);
+    --text-neutral-disable: var(--blue-30);
+    --text-neutral-primary: var(--blue-100);
+    --text-neutral-secondary: var(--blue-80);
+    --text-neutral-tertiary: var(--blue-70);
+    --text-neutral-inverse-primary: var(--blue-10);
+    --text-neutral-inverse-secondary: var(--blue-50);
+    --text-neutral-inverse-tertiary: var(--blue-30);
+    --text-semantic-error-inverse: var(--red-20);
+    --text-semantic-error-primary: var(--red-50);
+    --text-semantic-info-inverse: var(--blue-20);
+    --text-semantic-info-primary: var(--blue-50);
+    --text-semantic-success-inverse: var(--green-20);
+    --text-semantic-success-primary: var(--green-70);
+    --text-semantic-warning-inverse: var(--yellow-20);
+    --text-semantic-warning-primary: var(--yellow-50);
+}

@@ -1,0 +1,6 @@
+/* Responsive */
+:root {
+    --breakpoints-desktop: 1440px;
+    --breakpoints-tablet: 768px;
+    --breakpoints-mobile: 375px;
+}

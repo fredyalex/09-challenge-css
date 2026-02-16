@@ -1,0 +1,10 @@
+.a-avatar {
+    display: block;
+    width: var(--size-40);
+    border-radius: var(--radius-full);
+    object-fit: cover; 
+}
+
+.a-avatar--border {
+    border: var(--size-2) solid var(--border-brand-inversa);
+}

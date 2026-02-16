@@ -1,1 +1,5 @@
 /* Utilities */
+
+.u-text-brand-primary{
+    color: var(--text-brand-primary) !important;
+}

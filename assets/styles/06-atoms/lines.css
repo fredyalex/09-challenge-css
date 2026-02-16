@@ -1,0 +1,6 @@
+.a-line {
+    border: 0;
+    height: 1px;
+    background-color: var(--border-neutral-inverso-secondary);
+    margin: 1px;
+}

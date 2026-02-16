@@ -1,0 +1,9 @@
+.a-icon-diamond {
+    width: var(--size-12);
+    height: auto;
+}
+
+.a-icon-clock {
+    width: var(--size-20);
+    height: var(--size-20);
+}
